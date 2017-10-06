@@ -1,1 +1,2 @@
-- [2017-9-28](https://github.com/SmartBDE/sml/wiki/20170928) 项目雏形诞生
+- [2017-09-28](https://github.com/SmartBDE/sml/wiki/20170928) 项目雏形诞生
+- [2017-10-06](https://github.com/SmartBDE/sml/wiki/20171006) 技术选型小结
